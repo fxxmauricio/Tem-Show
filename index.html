@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TemShow | Onde bares encontram músicos, e músicos encontram palcos</title>
+<meta name="description" content="A TemShow conecta bares, restaurantes e casas da Zona Sul de São Paulo a músicos verificados. Deixe seu interesse e faça parte do começo.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F8F8F8; --surface-2:#F0F0F0; --line:#E4E4E4;
+    --blue-deep:#161616; --blue:#E8940F; --blue-light:#D97F0E;
+    --trust:#B36A0A; --text:#161616; --muted:#5C5C5C; --muted-2:#8B8B8B;
+    --grad:linear-gradient(135deg,#D97F0E 0%,#D97F0E 100%);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:hidden}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-light);font-weight:700}
+  h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.18}
+  h2{font-size:clamp(26px,4vw,38px);margin:10px 0 14px}
+  .sub{color:var(--muted);font-size:clamp(15px,2vw,17px);max-width:600px}
+  section{padding:76px 0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--grad);color:#FFFFFF;font-family:'Sora',sans-serif;font-weight:700;
+    font-size:16px;padding:16px 28px;border-radius:14px;border:none;cursor:pointer;
+    text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.45)}
+  .btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{
+    outline:2px solid var(--blue-light);outline-offset:2px}
+
+  /* ---------- topo ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Anton',sans-serif;font-weight:400;font-size:20px;letter-spacing:.04em;text-transform:uppercase;color:var(--text);text-decoration:none}
+  .nav .btn{padding:10px 18px;font-size:14px}
+
+  /* ---------- hero: a ponte ---------- */
+  .hero{padding:72px 0 40px;position:relative;text-align:center}
+  .hero::before{content:"";position:absolute;top:-140px;left:50%;transform:translateX(-50%);
+    width:640px;height:640px;border-radius:50%;
+    background:radial-gradient(circle,rgba(0,0,0,.18) 0%,transparent 65%);pointer-events:none}
+  .hero h1{font-size:clamp(32px,5.4vw,54px);font-weight:400;margin:16px auto 18px;max-width:760px}
+  .hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .sub{margin:0 auto}
+  .hero-cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+  .hero-note{font-size:13px;color:var(--muted-2);margin-top:14px}
+  .hero-note strong{color:var(--trust);font-weight:600}
+
+  /* a ponte: dois lados ligados pela onda */
+  .bridge{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;
+    max-width:820px;margin:48px auto 0;position:relative}
+  .side{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 22px;text-align:left}
+  .side .who{font-family:'Sora',sans-serif;font-weight:800;font-size:18px;margin-bottom:6px}
+  .side p{font-size:14px;color:var(--muted)}
+  .side .want{margin-top:14px;font-size:13px;color:var(--blue-light);font-weight:600}
+  .wave{display:flex;align-items:center;justify-content:center;gap:4px;height:80px}
+  .wave i{display:block;width:4px;border-radius:99px;background:var(--grad);height:14px;animation:wv 1.6s ease-in-out infinite}
+  .wave i:nth-child(2n){animation-delay:.2s;background:var(--blue-light)}
+  .wave i:nth-child(3n){animation-delay:.4s}
+  .wave i:nth-child(5n){animation-delay:.6s;background:var(--trust)}
+  @keyframes wv{0%,100%{height:12px}50%{height:56px}}
+  @media (prefers-reduced-motion:reduce){.wave i{animation:none;height:30px}}
+
+  /* ---------- manifesto ---------- */
+  .manifesto{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .manifesto blockquote{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.01em;
+    font-size:clamp(20px,3.2vw,30px);line-height:1.4;max-width:780px;margin:24px auto 0;text-align:center}
+  .manifesto blockquote em{font-style:normal;color:var(--blue-light)}
+  .manifesto .sub{margin:22px auto 0;text-align:center}
+
+  /* ---------- dois problemas, uma solução ---------- */
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+  .card .tag{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+    font-weight:700;padding:5px 10px;border-radius:8px;margin-bottom:14px;
+    color:var(--blue-light);background:rgba(0,0,0,.1)}
+  .card h3{font-size:19px;font-weight:700;margin-bottom:10px}
+  .card p{font-size:14.5px;color:var(--muted)}
+  .card ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+  .card li{display:flex;gap:10px;font-size:14px;color:var(--muted)}
+  .card li strong{color:var(--text);font-weight:600}
+  .card li svg{width:18px;height:18px;stroke:var(--trust);stroke-width:2;fill:none;flex-shrink:0;margin-top:3px}
+
+  /* ---------- princípios ---------- */
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  .pr{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+  .pr svg{width:26px;height:26px;stroke:var(--blue-light);stroke-width:1.8;fill:none;margin-bottom:14px}
+  .pr.trust svg{stroke:var(--trust)}
+  .pr h3{font-size:16.5px;font-weight:700;margin-bottom:6px}
+  .pr p{font-size:14px;color:var(--muted)}
+
+  /* ---------- formulário ---------- */
+  .form-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:34px;max-width:640px;margin:34px auto 0}
+  .toggle{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--bg);
+    border:1px solid var(--line);border-radius:14px;padding:6px;margin-bottom:8px}
+  .toggle button{background:transparent;border:none;color:var(--muted);font-family:'Sora',sans-serif;
+    font-weight:700;font-size:14px;padding:12px;border-radius:10px;cursor:pointer;transition:all .15s ease}
+  .toggle button.on{background:var(--grad);color:#FFFFFF;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{display:block;font-size:13px;font-weight:600;margin:16px 0 6px}
+  label span{color:var(--muted-2);font-weight:400}
+  input,select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;
+    color:var(--text);font-family:'Inter',sans-serif;font-size:15px;padding:13px 14px}
+  input::placeholder{color:var(--muted-2)}
+  select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238CA3C3' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+  .form-card .btn{width:100%;margin-top:26px}
+  .form-note{font-size:12.5px;color:var(--muted-2);text-align:center;margin-top:12px}
+  .success{display:none;text-align:center;padding:20px 0}
+  .success.show{display:block}
+  .success .ok{width:56px;height:56px;border-radius:50%;background:rgba(217,127,14,.1);border:1px solid rgba(217,127,14,.4);
+    display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .success .ok svg{width:26px;height:26px;stroke:var(--trust);stroke-width:2.5;fill:none}
+  .success h3{font-size:20px;margin-bottom:8px}
+  .success p{font-size:14px;color:var(--muted);max-width:400px;margin:0 auto 18px}
+  .success .btn{width:auto}
+  .err{color:#FF8A80;font-size:13px;text-align:center;margin-top:12px;display:none}
+
+  /* ---------- faq / footer ---------- */
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:12px}
+  summary{cursor:pointer;font-weight:600;font-size:15px;font-family:'Sora',sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  summary::after{content:"+";color:var(--blue-light);font-size:20px}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:10px;font-size:14px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;font-size:13px;color:var(--muted-2)}
+  .foot-wave{display:flex;align-items:center;justify-content:center;gap:4px;height:34px;margin-bottom:14px}
+  .foot-wave i{display:block;width:3px;border-radius:99px;background:var(--grad);height:10px}
+  .foot-wave i:nth-child(2n){height:20px;background:var(--blue-light)}
+  .foot-wave i:nth-child(3n){height:26px}
+
+  @media (max-width:820px){
+    section{padding:56px 0}
+    .hero{padding-top:48px}
+    .bridge{grid-template-columns:1fr}
+    .bridge .wave{height:56px}
+    .pair,.principles{grid-template-columns:1fr}
+    .grid2{grid-template-columns:1fr}
+    .form-card{padding:24px 18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">
+<img src="data:image/png;base64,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" alt="Logo TemShow" style="height:30px;width:auto">
+      <span><span style="color:#D97F0E">Tem</span>Show</span>
+    </a>
+    <a class="btn" href="#interesse" onclick="irForm(event)">Deixar meu interesse</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Zona Sul de São Paulo</span>
+    <h1>Onde bares encontram músicos.<br>E músicos encontram <em>palcos</em>.</h1>
+    <p class="sub">A ponte entre quem quer música ao vivo no seu espaço e quem vive de música.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#interesse" onclick="irForm(event)">Deixar meu interesse</a>
+    </div>
+    <p class="hero-note"><strong>Estamos começando pela Zona Sul</strong> · vagas limitadas para a rede de estreia</p>
+
+    <div class="bridge">
+      <div class="side">
+        <div class="who">Estabelecimentos</div>
+        <p>Querem música ao vivo que enche a casa, sem dor de cabeça para encontrar o artista certo.</p>
+      </div>
+      <div class="wave" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="side">
+        <div class="who">Músicos</div>
+        <p>Querem tocar mais, sem caçar show nem negociar no escuro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow">Por que a TemShow existe</span>
+    <blockquote>"A música independente já virou mercado. <em>Agora falta a infraestrutura.</em>"</blockquote>
+  </div>
+</section>
+
+<!-- DOIS LADOS, UMA SOLUÇÃO -->
+<section id="dois-lados">
+  <div class="wrap">
+    <span class="eyebrow">A ideia</span>
+    <h2>Um só lugar, dois lados atendidos</h2>
+    <div class="pair">
+      <div class="card">
+        <span class="tag">Para estabelecimentos</span>
+        <h3>Encontre o músico certo, sem complicação</h3>
+        <p>Diga o estilo, a data e o orçamento. A TemShow traz o artista.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Músicos avaliados e verificados</strong></span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Data, horário e valor em contrato</strong></span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Imprevisto com o artista? Problema nosso</strong></span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Para músicos</span>
+        <h3>Toque mais, corra atrás menos</h3>
+        <p>Os pedidos de show chegam até você, já com tudo definido.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Cachê fechado antes do show</strong></span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Cachê combinado por contrato</strong></span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg><span><strong>Cadastro gratuito</strong></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCÍPIOS -->
+<section class="manifesto" id="principios">
+  <div class="wrap">
+    <span class="eyebrow">Nossos compromissos</span>
+    <h2 style="text-align:left">O que a gente promete desde o dia um</h2>
+    <div class="principles">
+      <div class="pr trust">
+        <svg viewBox="0 0 24 24"><path d="M12 3l8 3.5V12c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6.5L12 3z"/><path d="M8.8 12l2.3 2.3 4.2-4.6"/></svg>
+        <h3>Confiança verificada</h3>
+        <p>Ninguém entra na rede sem passar pela curadoria.</p>
+      </div>
+      <div class="pr trust">
+        <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/><path d="M9.5 12.5l2 2 3.5-4"/></svg>
+        <h3>Garantia de Palco</h3>
+        <p>Imprevisto com o artista? A TemShow resolve a substituição. O show não para.</p>
+      </div>
+      <div class="pr">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        <h3>Combinado é combinado</h3>
+        <p>Com a TemShow, data, horário e cachê são combinados por contrato, protegendo o músico e o estabelecimento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section id="interesse">
+  <div class="wrap">
+    <div style="text-align:center">
+      <span class="eyebrow">Rede de estreia · Zona Sul</span>
+      <h2>Faça parte do começo</h2>
+      <p class="sub" style="margin:0 auto">Deixe suas informações e entre na lista da rede de estreia. Respondemos em até 48 horas úteis.</p>
+    </div>
+    <div class="form-card">
+      <div id="formArea">
+        <div class="toggle" role="tablist" aria-label="Tipo de cadastro">
+          <button type="button" id="tabMus" class="on" onclick="setModo('musico')">Sou músico</button>
+          <button type="button" id="tabEst" onclick="setModo('estab')">Tenho um estabelecimento</button>
+        </div>
+
+        <!-- Campos comuns -->
+        <div class="grid2">
+          <div>
+            <label for="nome" id="lblNome">Nome artístico ou da banda</label>
+            <input id="nome" type="text" placeholder="Ex.: Mari Bastos" autocomplete="name">
+          </div>
+          <div>
+            <label for="zap">Seu WhatsApp</label>
+            <input id="zap" type="tel" placeholder="(11) 9 0000-0000" autocomplete="tel">
+          </div>
+        </div>
+        <div class="grid2">
+          <div>
+            <label for="bairro">Bairro (Zona Sul)</label>
+            <select id="bairro">
+              <option value="">Selecionar</option>
+              <option>Vila Mariana</option><option>Moema</option><option>Brooklin</option>
+              <option>Campo Belo</option><option>Santo Amaro</option><option>Saúde</option>
+              <option>Jabaquara</option><option>Socorro / Interlagos</option><option>Outro (Zona Sul)</option>
+              <option>Fora da Zona Sul</option>
+            </select>
+          </div>
+          <div>
+            <label for="insta">Instagram <span>(opcional)</span></label>
+            <input id="insta" type="text" placeholder="@seuperfil">
+          </div>
+        </div>
+
+        <!-- Campos de músico -->
+        <div id="fMus">
+          <div class="grid2">
+            <div>
+              <label for="formato">Formato</label>
+              <select id="formato">
+                <option value="">Selecionar</option>
+                <option>Solo (voz e instrumento)</option><option>Dupla</option>
+                <option>Trio</option><option>Banda (4+)</option><option>DJ / instrumental</option>
+              </select>
+            </div>
+            <div>
+              <label for="cache">Faixa de cachê por show</label>
+              <select id="cache">
+                <option value="">Selecionar</option>
+                <option>Até R$ 300</option><option>R$ 300–500</option>
+                <option>R$ 500–800</option><option>Acima de R$ 800</option>
+              </select>
+            </div>
+          </div>
+          <label for="generos">Gêneros que você toca</label>
+          <input id="generos" type="text" placeholder="Ex.: MPB, bossa nova, pop acústico">
+        </div>
+
+        <!-- Campos de estabelecimento -->
+        <div id="fEst" style="display:none">
+          <div class="grid2">
+            <div>
+              <label for="tipo">Tipo de casa</label>
+              <select id="tipo">
+                <option value="">Selecionar</option>
+                <option>Bar</option><option>Restaurante</option><option>Hotel</option>
+                <option>Casa de shows / eventos</option><option>Outro</option>
+              </select>
+            </div>
+            <div>
+              <label for="freq">Música ao vivo com que frequência?</label>
+              <select id="freq">
+                <option value="">Selecionar</option>
+                <option>Toda semana</option><option>2x por mês</option>
+                <option>1x por mês</option><option>Datas especiais</option>
+                <option>Ainda não tenho, quero começar</option>
+              </select>
+            </div>
+          </div>
+          <label for="estilo">Que estilo combina com a sua casa? <span>(opcional)</span></label>
+          <input id="estilo" type="text" placeholder="Ex.: MPB, samba, jazz, rock acústico">
+        </div>
+
+        <button class="btn" id="btnEnviar" onclick="enviar()">Deixar meu interesse</button>
+        <p class="err" id="erro"></p>
+        <p class="form-note">Seus dados são usados apenas para montarmos a rede de estreia da TemShow.</p>
+      </div>
+
+      <div class="success" id="sucesso">
+        <div class="ok"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h3 id="sucTitulo">Interesse enviado!</h3>
+        <p id="sucTexto">Recebemos seus dados. Nossa equipe analisa e chama você no WhatsApp em até 48 horas úteis.</p>
+        <a class="btn" id="dmLink" href="https://instagram.com/temshow.br" target="_blank" rel="noopener">Abrir DM do @temshow.br</a>
+        <p class="form-note" id="fallbackTxt" style="margin-top:14px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="manifesto">
+  <div class="wrap" style="max-width:720px">
+    <span class="eyebrow">Dúvidas frequentes</span>
+    <h2>Antes de você perguntar</h2>
+    <details>
+      <summary>A plataforma já está no ar?</summary>
+      <p>Estamos montando a rede de estreia da Zona Sul. Quem entra agora é atendido de perto e será o primeiro a usar a plataforma.</p>
+    </details>
+    <details>
+      <summary>Quanto custa?</summary>
+      <p>Nada para entrar. Comissão só sobre shows que acontecem.</p>
+    </details>
+    <details>
+      <summary>Sou músico de outra região. Posso deixar meu interesse?</summary>
+      <p>Pode. Você entra na fila da sua região e é avisado quando a TemShow chegar lá.</p>
+    </details>
+    <details>
+      <summary>Como funciona a curadoria dos músicos?</summary>
+      <p>Depois do cadastro, nossa equipe entra em contato pelo WhatsApp e pede um vídeo seu tocando. Avaliamos qualidade, repertório e profissionalismo.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-wave" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <p><b style="color:var(--text)">TemShow</b> · A música independente já virou mercado. Agora falta a infraestrutura.</p>
+    <p style="margin-top:6px">Zona Sul, São Paulo · © 2026 TemShow</p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — Mauricio, edite apenas estas 3 linhas:
+   1) EMAIL_TEMSHOW: seu Gmail. Os formulários chegam nele via
+      FormSubmit (gratuito). No PRIMEIRO envio, o FormSubmit manda um
+      e-mail de ativação — clique no link dele uma única vez.
+   2) WHATSAPP_TEMSHOW: quando tiver o chip (formato 5511900000000).
+      Usado como plano B se o envio de e-mail falhar.
+   3) INSTAGRAM_TEMSHOW: se o @ mudar, atualize aqui.
+===================================================================== */
+const EMAIL_TEMSHOW     = "femaurix@gmail.com";
+const WHATSAPP_TEMSHOW  = "";                       // ex.: "5511912345678"
+const INSTAGRAM_TEMSHOW = "temshow.br";         // sem o @
+/* ===================================================================== */
+
+let modo = 'musico';
+
+function irForm(e){
+  e.preventDefault();
+  document.getElementById('interesse').scrollIntoView({behavior:'smooth'});
+}
+
+function setModo(m){
+  modo = m;
+  document.getElementById('tabMus').classList.toggle('on', m==='musico');
+  document.getElementById('tabEst').classList.toggle('on', m==='estab');
+  document.getElementById('fMus').style.display = m==='musico' ? 'block' : 'none';
+  document.getElementById('fEst').style.display = m==='estab' ? 'block' : 'none';
+  document.getElementById('lblNome').textContent =
+    m==='musico' ? 'Nome artístico ou da banda' : 'Nome do estabelecimento';
+  document.getElementById('nome').placeholder =
+    m==='musico' ? 'Ex.: Mari Bastos' : 'Ex.: Bar do Beco';
+  document.getElementById('erro').style.display='none';
+}
+
+function enviar(){
+  const v = id => document.getElementById(id).value.trim();
+  const erro = document.getElementById('erro');
+  const nome=v('nome'), zap=v('zap'), bairro=v('bairro'), insta=v('insta');
+  let dados = null;
+
+  if(modo==='musico'){
+    const formato=v('formato'), cache=v('cache'), generos=v('generos');
+    if(!nome||!zap||!bairro||!generos){
+      erro.textContent='Preencha nome, WhatsApp, bairro e gêneros para enviar.';
+      erro.style.display='block'; return;
+    }
+    dados = {
+      "Tipo":"Músico", "Nome":nome, "WhatsApp":zap, "Bairro":bairro,
+      "Formato":formato||"—", "Gêneros":generos, "Cachê":cache||"—",
+      "Instagram":insta||"—"
+    };
+  } else {
+    const tipo=v('tipo'), freq=v('freq'), estilo=v('estilo');
+    if(!nome||!zap||!bairro||!tipo){
+      erro.textContent='Preencha o nome da casa, WhatsApp, bairro e o tipo de estabelecimento para enviar.';
+      erro.style.display='block'; return;
+    }
+    dados = {
+      "Tipo":"Estabelecimento", "Nome":nome, "WhatsApp":zap, "Bairro":bairro,
+      "Tipo de casa":tipo, "Frequência":freq||"—", "Estilo":estilo||"—",
+      "Instagram":insta||"—"
+    };
+  }
+
+  erro.style.display='none';
+  enviarDados(dados);
+}
+
+async function enviarDados(dados){
+  const btn = document.getElementById('btnEnviar');
+  const erro = document.getElementById('erro');
+
+  // 1ª via: e-mail (FormSubmit → Gmail do Mauricio)
+  if(EMAIL_TEMSHOW && !EMAIL_TEMSHOW.includes('SEU_EMAIL_AQUI')){
+    btn.disabled = true; btn.textContent = 'Enviando...';
+    try{
+      const r = await fetch('https://formsubmit.co/ajax/'+EMAIL_TEMSHOW, {
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body: JSON.stringify({
+          _subject: 'Novo interesse TemShow: '+dados["Tipo"]+': '+dados["Nome"],
+          _template: 'table',
+          _captcha: 'false',
+          ...dados
+        })
+      });
+      if(r.ok){ mostrarSucesso('email'); return; }
+    }catch(e){ /* cai para o plano B abaixo */ }
+    btn.disabled = false; btn.textContent = 'Deixar meu interesse';
+  }
+
+  // Plano B: copia os dados e direciona para a DM do Instagram
+  const msg = Object.entries(dados).map(([k,val]) => k+': '+val).join('\n');
+  const done = () => mostrarSucesso('dm');
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText('INTERESSE, REDE DE ESTREIA TEMSHOW\n'+msg).then(done).catch(done);
+  } else { done(); }
+}
+
+function mostrarSucesso(tipo){
+  document.getElementById('formArea').style.display='none';
+  const s = document.getElementById('sucesso');
+  const dm = document.getElementById('dmLink');
+  dm.href = 'https://instagram.com/'+INSTAGRAM_TEMSHOW;
+
+  if(tipo === 'email'){
+    document.getElementById('sucTitulo').textContent = 'Interesse enviado!';
+    document.getElementById('sucTexto').textContent =
+      'Recebemos seus dados. Nossa equipe analisa e chama você no WhatsApp em até 48 horas úteis.';
+    dm.style.display = 'none';
+    document.getElementById('fallbackTxt').textContent =
+      'Enquanto isso, siga a TemShow no Instagram: @'+INSTAGRAM_TEMSHOW;
+  } else {
+    document.getElementById('sucTitulo').textContent = 'Quase lá! Seus dados foram copiados.';
+    document.getElementById('sucTexto').textContent =
+      'Não conseguimos enviar automaticamente. Cole a mensagem na nossa DM do Instagram para finalizar.';
+    dm.style.display = 'inline-flex';
+    document.getElementById('fallbackTxt').textContent =
+      'Se o botão de copiar falhou, tire um print deste formulário e mande na DM.';
+  }
+  s.classList.add('show');
+  s.scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+</body>
+</html>
